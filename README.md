@@ -40,4 +40,3 @@ Ao realizar a atividade, foi possível perceber que pequenas mudanças na formul
 
  A Engenharia de Prompt é essencial para melhorar a interação com sistemas de Inteligência Artificial. Saber formular perguntas de maneira estratégica permite obter resultados mais precisos, úteis e alinhados ao objetivo desejado.
 
-A Engenharia de Prompt é essencial para melhorar a interação com sistemas de Inteligência Artificial. Saber formular perguntas de maneira estratégica permite obter resultados mais precisos, úteis e alinhados ao objetivo desejado.
